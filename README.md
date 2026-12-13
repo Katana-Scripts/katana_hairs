@@ -37,7 +37,7 @@
 2. Clone the repository into that directory:
 
    ```bash
-   git clone https://github.com/katanadesk/katana_hairs/
+   git clone https://github.com/Katana-Scripts/katana_hairs/
    ```
 
 3. Add the resource to your `server.cfg`:
